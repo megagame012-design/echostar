@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VARAL PROJECT</title>
+  <meta name="description" content="">
+  <meta name="theme-color" content="#5A1717">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.shopify.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,700&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=7">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <nav aria-label="Principal">
+        <a href="index.html#coleccion" aria-current="page">Colección</a>
+        <a href="index.html#simbolos">Símbolos</a>
+        <a href="index.html#arma">Arma la tuya</a>
+        <a href="index.html#historia">Historia</a>
+      </nav>
+      <button class="menu-btn" aria-label="Abrir menú">Menú</button>
+      <a class="header__logo" href="index.html" aria-label="Varal Project, inicio"><img src="https://varalproject.com/cdn/shop/files/logo_varal_project_listo_-_copia.png?v=1793464356&width=520" alt="Varal Project" width="73" height="42"></a>
+      <div class="header__tools">
+        <a class="hide-m" href="index.html#comunidad">Comunidad</a>
+        <a class="hide-m" href="https://varalproject.com/account">Cuenta</a>
+        <button class="cart-btn" data-cart aria-label="Abrir cesta">Cesta <span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="pdp-top">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Ruta"><a href="index.html">Inicio</a><span>/</span><a href="index.html#coleccion">Colección 01</a><span>/</span><span id="crumb"></span></nav>
+      <div class="pdp">
+        <div class="gallery" id="gallery"></div>
+        <div class="buy" id="buy"></div>
+      </div>
+    </div>
+
+    <section class="band band--ink meaning">
+      <div class="wrap meaning__inner">
+        <div>
+          <small id="m-kicker"></small>
+          <h2 class="meaning__glyph mix" id="m-glyph" data-split></h2>
+        </div>
+        <p id="m-text" class="rv"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2 class="mix h-m" data-split><span class="n">También en</span> <span class="sc">la colección</span></h2>
+          <a class="link" style="justify-self:end" href="index.html#coleccion">Ver toda la colección</a>
+        </div>
+        <div class="grid grid--4" id="related"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mbar" id="mbar"><div><span id="mb-v"></span><strong id="mb-n"></strong></div><button class="btn" id="mb-add">Añadir</button></div>
+  <div class="lightbox" id="lb"><button aria-label="Cerrar">Cerrar</button><img alt=""></div>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+<div class="footer__brand"><p>La tradición también <span class="sc">evoluciona.</span></p></div>
+        <div>
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="producto.html?p=origin-tee">Origin Tee</a></li>
+            <li><a href="producto.html?p=essence-tee">Essence Tee</a></li>
+            <li><a href="producto.html?p=purpose-tee">Purpose Tee</a></li>
+            <li><a href="producto.html?p=origin-hoodie">Origin Hoodie</a></li>
+            <li><a href="producto.html?p=essence-hoodie">Essence Hoodie</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ayuda</h4>
+          <ul>
+            <li><a href="https://varalproject.com/policies/shipping-policy">Envíos</a></li>
+            <li><a href="https://varalproject.com/policies/refund-policy">Devoluciones</a></li>
+            <li><a href="https://varalproject.com/pages/contact">Contacto</a></li>
+            <li><a href="mailto:contacto@varalproject.com">contacto@varalproject.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Síguenos</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/varalproject/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@varalproject" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="https://whatsapp.com/channel/0029Vb8xb9bJf05XMlXDyF27" target="_blank" rel="noopener">Canal de WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__word mix" aria-hidden="true"><span class="g">Varal</span> <span class="sc">Project</span></p>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Varal Project</span>
+        <ul>
+          <li><a href="https://varalproject.com/pages/aviso-legal">Aviso legal</a></li>
+          <li><a href="https://varalproject.com/policies/privacy-policy">Privacidad</a></li>
+          <li><a href="https://varalproject.com/pages/politica-de-cookies">Cookies</a></li>
+          <li><a href="https://varalproject.com/policies/terms-of-service">Términos</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/data.js?v=3"></script>
+  <script src="assets/app.js?v=6"></script>
+  <script>
+    (() => {
+      const { $, $$, eur, byHandle, card, bindCards, add, isLife, nameHTML } = VARAL;
+      const q = new URLSearchParams(location.search);
+      const p = byHandle(q.get('p')) || PRODUCTS[0];
+      let color = p.colors.find(c => c.name === q.get('c')) || p.colors[0];
+      let size = null;
+
+      document.title = `${p.name} — VARAL PROJECT`;
+      $('meta[name=description]').content = p.short;
+      $('#crumb').textContent = p.name;
+
+      const gallery = $('#gallery');
+      const drawGallery = () => {
+        gallery.innerHTML = color.images.map((f, i) => `<figure class="rv-img" style="--d:${i * 90}ms" data-cursor="Ampliar"><img class="${isLife(f) ? 'life' : 'pack'}" src="${img(f, i === 0 ? 1600 : 1000)}" alt="${p.name} en ${color.name}, vista ${i + 1}" ${i > 1 ? 'loading="lazy"' : ''}></figure>`).join('');
+        VARAL.reveal(gallery);
+        $$('figure', gallery).forEach((fig, i) => fig.addEventListener('click', () => {
+          if (matchMedia('(max-width:900px)').matches) return;
+          $('#lb img').src = img(color.images[i], 2200); $('#lb').classList.add('open'); document.body.classList.add('lock');
+        }));
+      };
+      $('#lb').addEventListener('click', () => { $('#lb').classList.remove('open'); document.body.classList.remove('lock'); });
+
+      const buy = $('#buy');
+      buy.innerHTML = `
+        <div class="buy__top">${p.type} · Corte ${p.fit.toLowerCase()} · Símbolo ${p.numeral}</div>
+        <h1 class="mix" data-split>${nameHTML(p)}</h1>
+        <div class="buy__price"><strong class="price">${eur(p.price)}</strong><span class="muted">IVA incluido</span></div>
+        <p class="buy__short">${p.short}</p>
+
+        <div class="opt">
+          <div class="step__h">Color <span id="cv">${color.name}</span></div>
+          <div class="colors">${p.colors.map(c => `<button class="swatch" style="--c:${SWATCH[c.name]}" aria-label="${c.name}" aria-pressed="${c === color}" data-c="${c.name}"></button>`).join('')}</div>
+        </div>
+        <div class="opt">
+          <div class="step__h">Talla <span id="sv">Elige una</span></div>
+          <div class="sizes">${p.sizes.map(s => `<button aria-pressed="false" data-s="${s}">${s}</button>`).join('')}</div>
+          <p class="hint" style="margin-top:14px">Corte ${p.fit.toLowerCase()}. ¿Dudas con la talla? <a class="link" href="mailto:contacto@varalproject.com?subject=Talla%20${encodeURIComponent(p.name)}">Te ayudamos</a></p>
+        </div>
+        <div class="buy__cta">
+          <button class="btn btn--red btn--block" id="add">Añadir a la cesta</button>
+          <p class="hint">Disponible. Se prepara bajo demanda para tu pedido.</p>
+        </div>
+
+        <div class="acc">
+          <details open><summary>El diseño <span class="pm"></span></summary><div class="acc__body">${p.description}</div></details>
+          <details><summary>Tejido y corte <span class="pm"></span></summary><div class="acc__body"><ul>${p.fabric.map(f => `<li>${f}</li>`).join('')}</ul></div></details>
+          <details><summary>Envíos <span class="pm"></span></summary><div class="acc__body">Cada pieza se prepara bajo demanda, así que el tiempo de preparación puede variar según el producto y el volumen de pedidos. Cuando esté disponible, te facilitaremos el seguimiento del envío. <a class="link" href="https://varalproject.com/policies/shipping-policy">Política de envíos</a></div></details>
+          <details><summary>Devoluciones <span class="pm"></span></summary><div class="acc__body">Tienes 14 días naturales desde la recepción para desistir de la compra, sin necesidad de justificarlo. Si recibes un producto defectuoso o equivocado, lo solucionamos. <a class="link" href="https://varalproject.com/policies/refund-policy">Política de devoluciones</a></div></details>
+        </div>`;
+
+      const setColor = name => {
+        color = p.colors.find(c => c.name === name);
+        $('#cv').textContent = color.name;
+        $$('.colors .swatch').forEach(s => s.setAttribute('aria-pressed', s.dataset.c === name));
+        gallery.classList.add('swap');
+        setTimeout(() => { drawGallery(); gallery.classList.remove('swap'); }, 220);
+        history.replaceState(null, '', `?p=${p.handle}&c=${encodeURIComponent(name)}`);
+        syncBar();
+      };
+      $$('.colors .swatch').forEach(s => s.addEventListener('click', () => setColor(s.dataset.c)));
+      $$('.sizes button').forEach(b => b.addEventListener('click', () => {
+        size = b.dataset.s;
+        $$('.sizes button').forEach(x => x.setAttribute('aria-pressed', x === b));
+        $('#sv').textContent = `Talla ${size}`; $('#sv').style.color = '';
+        syncBar();
+      }));
+      const tryAdd = () => {
+        if (!size) {
+          const s = $('.sizes'); s.classList.remove('shake'); void s.offsetWidth; s.classList.add('shake');
+          $('#sv').textContent = 'Elige tu talla'; $('#sv').style.color = 'var(--red-2)';
+          s.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+        add(p.handle, color.name, size);
+      };
+      $('#add').addEventListener('click', tryAdd);
+      $('#mb-add').addEventListener('click', tryAdd);
+
+      /* barra móvil */
+      const mbar = $('#mbar');
+      const syncBar = () => { $('#mb-n').textContent = `${p.name} · ${eur(p.price)}`; $('#mb-v').textContent = `${color.name}${size ? ' · ' + size : ''}`; };
+      const addBtn = $('#add');
+      const barCheck = () => mbar.classList.toggle('show', addBtn.getBoundingClientRect().bottom < 0);
+      addEventListener('scroll', barCheck, { passive: true }); barCheck();
+      syncBar();
+
+      /* significado */
+      const meanings = {
+        I: 'YHWH, el nombre de Dios en hebreo. Cuatro letras que no se pronunciaban por respeto y que están en el origen de todo lo demás. Por eso esta línea se llama Origin.',
+        II: 'La corona de espinas: burla para quienes la trenzaron, signo de entrega para quien la llevó. Un diseño sobrio, para que lo que importe sea el significado.',
+        III: 'Tres cruces en el Calvario. En medio, la que da sentido a las otras dos. Un recordatorio de que el propósito se elige y se sostiene cada día.'
+      };
+      const glyphs = { I: '<span class="g">YHWH</span>', II: '<span class="n">La</span> <span class="s">corona</span>', III: '<span class="n">Tres</span> <span class="sc">cruces</span>' };
+      $('#m-kicker').textContent = `Símbolo ${p.numeral} · ${p.symbolName}`;
+      $('#m-glyph').innerHTML = glyphs[p.numeral];
+      $('#m-text').textContent = meanings[p.numeral];
+
+      /* relacionados */
+      const rel = PRODUCTS.filter(x => x !== p).slice(0, 4);
+      const relEl = $('#related');
+      relEl.innerHTML = rel.map(x => card(x, 700)).join('');
+      bindCards(relEl, 700);
+
+      drawGallery();
+      VARAL.reveal();
+    })();
+  </script>
+</body>
+</html>
